@@ -14,7 +14,7 @@
   --radius-sm: 0.65rem;
   --radius-md: 0.95rem;
   --radius-lg: 1.35rem;
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 *,
@@ -165,9 +165,33 @@ button {
 
   .reveal {
     opacity: 0;
-    translate: 0 14px;
-    animation: fade-up 0.65s var(--ease) forwards;
-    animation-delay: calc(140ms + var(--d, 0ms));
+    translate: 0 20px;
+    animation: fade-up 0.95s var(--ease) forwards;
+    animation-delay: calc(160ms + var(--d, 0ms));
+  }
+
+  .stagger {
+    opacity: 0;
+    translate: 0 26px;
+    transition: opacity 0.88s var(--ease), translate 0.88s var(--ease);
+    transition-delay: calc(var(--i, 0) * 105ms);
+  }
+
+  .stagger.show {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  .stage-item {
+    opacity: 0;
+    translate: 0 20px;
+    transition: opacity 0.85s var(--ease), translate 0.85s var(--ease);
+    transition-delay: calc(520ms + var(--i, 0) * 110ms);
+  }
+
+  .stage-item.show {
+    opacity: 1;
+    translate: 0 0;
   }
 }
 

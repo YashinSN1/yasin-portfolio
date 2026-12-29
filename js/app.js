@@ -127,6 +127,16 @@
       if (!btn) return;
       filters.querySelectorAll(".filter-btn").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
       renderMore(btn.dataset.cat);
+      if (!reducedMotion) {
+        const cards = moreGrid?.querySelectorAll(".card") || [];
+        cards.forEach((c, i) => {
+          c.classList.add("stagger");
+          c.style.setProperty("--i", String(Math.min(i, 8)));
+        });
+        requestAnimationFrame(() =>
+          requestAnimationFrame(() => cards.forEach((c) => c.classList.add("show")))
+        );
+      }
     });
   }
 
@@ -162,7 +172,24 @@
         ? `<a class="btn btn-secondary" href="${esc(p.codeUrl)}" target="_blank" rel="noopener noreferrer">View code ↗</a>`
         : `<button type="button" class="btn btn-disabled" disabled>Code not public yet</button>`);
 
+    const seq = [
+      ".modal-top",
+      ".modal-title",
+      ".modal-summary",
+      ".modal-media",
+      ".detail-box",
+      "#m-stack",
+      ".modal-footer",
+    ];
+    modal.querySelectorAll(seq.join(",")).forEach((el, i) => {
+      el.style.setProperty("--i", String(i));
+    });
+    modal.classList.remove("modal-enter");
     modal.showModal();
+    if (!reducedMotion) {
+      void modal.offsetWidth;
+      modal.classList.add("modal-enter");
+    }
   };
 
   if (modal) {
@@ -171,6 +198,7 @@
     });
     modal.addEventListener("close", () => {
       modal.querySelector("video")?.pause();
+      modal.classList.remove("modal-enter");
     });
   }
 
@@ -254,5 +282,90 @@
         showToast(cfg.contact.email);
       }
     });
+  }
+
+  const staggerSelector = [
+    ".kicker",
+    ".section-title",
+    ".about-title",
+    ".section-note",
+    ".more-title",
+    ".faq-lead",
+    ".card",
+    ".info-card",
+    ".step",
+    ".faq-item",
+    ".about-copy > p",
+    ".note-box",
+    ".skills-box",
+    ".skills-box .pill",
+    ".contact-card",
+    ".contact-note",
+    ".center-cta",
+    ".footer-row > *",
+  ].join(",");
+
+  const revealGroup = (root) => {
+    root.querySelectorAll(".stagger").forEach((el) => el.classList.add("show"));
+  };
+
+  if (!reducedMotion && "IntersectionObserver" in window) {
+    const stageItems = document.querySelectorAll("#stage .jump-card, #stage .bubble, #stage .chip");
+    stageItems.forEach((el, i) => {
+      el.classList.add("stage-item");
+      el.style.setProperty("--i", String(Math.min(i, 10)));
+    });
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => stageItems.forEach((el) => el.classList.add("show")));
+    });
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          revealGroup(entry.target);
+          io.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
+    );
+
+    document.querySelectorAll(".section, .footer").forEach((sec) => {
+      const items = sec.querySelectorAll(staggerSelector);
+      items.forEach((el, i) => {
+        el.classList.add("stagger");
+        el.style.setProperty("--i", String(Math.min(i, 10)));
+      });
+      io.observe(sec);
+    });
+  }
+
+  if (finePointer && !reducedMotion) {
+    const interactiveSel = ".card, .info-card, .contact-card";
+    document.addEventListener(
+      "pointermove",
+      (e) => {
+        const el = e.target.closest(interactiveSel);
+        if (!el) return;
+        const r = el.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width;
+        const py = (e.clientY - r.top) / r.height;
+        el.style.setProperty("--mx", `${(px * 100).toFixed(1)}%`);
+        el.style.setProperty("--my", `${(py * 100).toFixed(1)}%`);
+        el.style.setProperty("--rx", `${((0.5 - py) * 5).toFixed(2)}deg`);
+        el.style.setProperty("--ry", `${((px - 0.5) * 5).toFixed(2)}deg`);
+      },
+      { passive: true }
+    );
+    document.addEventListener(
+      "pointerout",
+      (e) => {
+        const el = e.target.closest(interactiveSel);
+        if (!el || el.contains(e.relatedTarget)) return;
+        el.style.removeProperty("--rx");
+        el.style.removeProperty("--ry");
+      },
+      { passive: true }
+    );
   }
 })();

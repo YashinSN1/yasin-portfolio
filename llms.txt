@@ -1,0 +1,17 @@
+# Yasin — Full-Stack Web Developer
+
+> Mobile-first websites and practical MERN web apps built to solve everyday problems.
+
+## Core Stack
+- MongoDB, Express.js, React, Node.js (MERN)
+- JavaScript (ES6+), HTML5, CSS3, REST APIs, Git & GitHub
+
+## Featured Projects (Demo)
+- Mom's cloth shop: Voice-first diary for sales, payments, and customer dues.
+- Habit builder: Check-in tracker built to help users restart after missing a day.
+- Rental booking system: Booking calendar that prevents double-booking chairs or tents.
+- Home baker orders: Order form with available dates and live order status.
+
+## Contact
+- WhatsApp, Email, and GitHub links live in `js/config.js`.
+- Typical response time: within 24 hours.

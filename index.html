@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B132B" />
+
+    <title>Yasin — Full-Stack Web Developer</title>
+    <meta
+      name="description"
+      content="Yasin is a full-stack MERN developer building fast, mobile-first websites and practical web apps. Replies within 24 hours."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Yasin — Full-Stack Web Developer" />
+    <meta
+      property="og:description"
+      content="Clean, fast websites and practical MERN web apps built for phones first."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Yasin — Full-Stack Web Developer" />
+    <meta
+      name="twitter:description"
+      content="Clean, fast websites and practical MERN web apps built for phones first."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B132B'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%233A506B' stroke-width='2'/%3E%3Cpath d='M18 16L32 35L46 16' stroke='%23FFFFFF' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Cpath d='M32 35V49' stroke='%23FFFFFF' stroke-width='6' stroke-linecap='round' stroke-opacity='0.65'/%3E%3C/svg%3E"
+    />
+
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+    <link rel="stylesheet" href="css/modal.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "name": "Yasin",
+            "jobTitle": "Full-Stack Web Developer",
+            "knowsAbout": ["MongoDB", "Express.js", "React", "Node.js", "JavaScript", "HTML5", "CSS3", "REST APIs"]
+          },
+          {
+            "@type": "WebSite",
+            "name": "Yasin Portfolio",
+            "description": "Portfolio of Yasin, a MERN full-stack web developer building practical websites and web apps."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How much do you charge?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on what you need, so let’s talk first. Tell me about the project and we’ll agree on a fair price together."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will it work properly on phones?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Sites and apps are built for phone screens first, then scaled cleanly for tablets and laptops."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I add more pages or features later?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The code is organized into separate files so adding new pages, projects, or features later is straightforward."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I reach you and when do you reply?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "WhatsApp, email, or GitHub, whichever is easier. Replies usually arrive within 24 hours."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <script src="js/config.js" defer></script>
+    <script src="js/projects.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#intro-heading">Skip to content</a>
+
+    <div class="ambient-bg" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="cursor-glow" id="cursor-glow"></div>
+    </div>
+
+    <div class="opening-veil" aria-hidden="true"></div>
+
+    <header class="header" id="header">
+      <div class="container">
+        <div class="nav-bar">
+          <a class="logo-mark" href="#top" aria-label="Back to top">
+            <svg width="24" height="24" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <circle cx="32" cy="32" r="28" stroke="rgb(255 255 255 / 0.85)" stroke-width="4.4" />
+              <path d="M21 20L32 35L43 20" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M32 35V46" stroke="rgb(255 255 255 / 0.68)" stroke-width="4.8" stroke-linecap="round" />
+            </svg>
+          </a>
+
+          <nav class="nav" aria-label="Primary">
+            <ul class="nav-links">
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#process">Process</a></li>
+              <li><a href="#about">About</a></li>
+              <li class="mobile-only"><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+
+          <a class="nav-cta" href="#contact">
+            <span>Contact</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+
+          <div class="progress-bar" id="progress" aria-hidden="true"></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="intro-heading">
+        <div class="container">
+          <div class="hero-center">
+            <p class="hero-eyebrow reveal" style="--d: 40ms">Web developer · MERN stack</p>
+
+            <h1 id="intro-heading" class="hero-title" tabindex="-1">
+              <span class="reveal" style="--d: 90ms">Hi, I’m <strong class="hero-name" data-name>Yasin</strong>.</span>
+              <span class="reveal" style="--d: 160ms" data-headline>I build websites &amp; web apps.</span>
+            </h1>
+
+            <p class="hero-lead reveal" style="--d: 220ms" data-subheadline>
+              Clean, fast sites and apps that work properly on phones. MongoDB, Express, React, and Node on the inside, simple to use on the outside.
+            </p>
+
+            <div class="hero-actions reveal" style="--d: 280ms">
+              <span class="btn-orbit">
+                <a class="btn btn-orbit-inner" href="#projects">View work ↗</a>
+              </span>
+              <a class="btn btn-secondary" href="#contact">Contact me ↗</a>
+            </div>
+          </div>
+
+          <div class="stage reveal" id="stage" style="--d: 340ms" aria-label="How Yasin builds web apps">
+            <div class="stage-halo" aria-hidden="true"></div>
+
+            <div class="stage-frame" aria-hidden="true">
+              <strong>How I work</strong>
+              <span>Idea → Live App</span>
+            </div>
+
+            <svg class="stage-lines" viewBox="0 0 1100 360" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M180 110 H316 V184 H390" />
+              <path d="M210 184 H390" />
+              <path d="M180 262 H316 V184" />
+              <path d="M700 184 H845" />
+              <path d="M775 184 V128 H875" />
+              <path d="M775 184 V238 H860" />
+            </svg>
+
+            <div class="stage-grid">
+              <div class="stage-left">
+                <a class="jump-card float" href="#projects" data-jump="moms-cloth-shop" style="--f: 0s">
+                  <div class="jump-top">
+                    <span class="jump-icon" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                        <line x1="12" x2="12" y1="19" y2="22" />
+                      </svg>
+                    </span>
+                    <strong>01 · Shop Diary</strong>
+                    <span class="jump-arrow" aria-hidden="true">↗</span>
+                  </div>
+                  <span class="jump-sub">Voice sales &amp; dues</span>
+                </a>
+
+                <a class="jump-card jump-offset float" href="#projects" data-jump="habit-builder" style="--f: -2s">
+                  <div class="jump-top">
+                    <span class="jump-icon" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                        <path d="M3 3v5h5" />
+                        <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                      </svg>
+                    </span>
+                    <strong>02 · Habit Builder</strong>
+                    <span class="jump-arrow" aria-hidden="true">↗</span>
+                  </div>
+                  <span class="jump-sub">Restart after a miss</span>
+                </a>
+
+                <a class="jump-card float" href="#projects" data-jump="rental-booking-system" style="--f: -3.8s">
+                  <div class="jump-top">
+                    <span class="jump-icon" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                        <rect width="18" height="18" x="3" y="4" rx="2" />
+                        <line x1="16" x2="16" y1="2" y2="6" />
+                        <line x1="8" x2="8" y1="2" y2="6" />
+                        <line x1="3" x2="21" y1="10" y2="10" />
+                      </svg>
+                    </span>
+                    <strong>03 · Bookings</strong>
+                    <span class="jump-arrow" aria-hidden="true">↗</span>
+                  </div>
+                  <span class="jump-sub">No double bookings</span>
+                </a>
+              </div>
+
+              <div class="stage-center">
+                <div class="bubble bubble-left float" style="--f: -0.5s">
+                  <div class="bubble-meta">
+                    <span class="bubble-num">01</span>
+                    <strong>Your problem</strong>
+                    <span class="bubble-step">Start</span>
+                  </div>
+                  <p>Something is slow, messy, or still getting tracked on paper.</p>
+                </div>
+
+                <div class="bubble bubble-right float" style="--f: -2.4s">
+                  <div class="bubble-meta">
+                    <strong>Build it right</strong>
+                    <span class="bubble-step">Frontend + API</span>
+                  </div>
+                  <p>Simple screens up front, with a solid backend and database behind them.</p>
+                </div>
+
+                <div class="bubble bubble-left bubble-accent float" style="--f: -1.4s">
+                  <div class="bubble-meta">
+                    <span class="bubble-num">03</span>
+                    <strong>Problem fixed</strong>
+                    <span class="bubble-step">Result</span>
+                  </div>
+                  <p>You get a fast web app made specifically to fix that exact problem.</p>
+                </div>
+
+                <div class="bubble bubble-right bubble-soft float" style="--f: -3.2s">
+                  <div class="bubble-meta">
+                    <strong>Handover</strong>
+                    <span class="bubble-step">Clean code</span>
+                  </div>
+                  <p>Tested on phones, kept safe, and easy to add to later.</p>
+                </div>
+              </div>
+
+              <div class="stage-right">
+                <span class="chip chip-main chip-offset float" style="--f: -1s">MERN Stack</span>
+                <div class="chip-pair">
+                  <span class="chip float" style="--f: -3s">Mongo · Express</span>
+                  <span class="chip float" style="--f: -1.8s">React · Node.js</span>
+                </div>
+                <span class="chip float" style="--f: -3.8s">HTML · CSS · JS · Tailwind</span>
+                <span class="chip chip-offset float" style="--f: -2.5s">REST APIs · SQL · Git</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker">Work</p>
+              <h2 id="projects-heading" class="section-title">Main projects.</h2>
+            </div>
+            <p class="section-note">
+              Click any card to see the problem, what I’m building, and what’s still left to solve.
+            </p>
+          </div>
+
+          <div class="projects-main" id="main-projects"></div>
+
+          <div class="more-head">
+            <div>
+              <p class="kicker">More work</p>
+              <h3 class="more-title">Other apps I’m building</h3>
+            </div>
+            <div class="filters" id="project-filters" role="group" aria-label="Filter projects" hidden></div>
+          </div>
+
+          <div class="projects-more" id="more-projects"></div>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-labelledby="services-heading">
+        <div class="container">
+          <div class="center-head">
+            <p class="kicker">What I build</p>
+            <h2 id="services-heading" class="section-title">
+              If you need <span class="muted">something built right</span>
+            </h2>
+          </div>
+
+          <div class="grid-3">
+            <article class="info-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+                  <rect width="18" height="14" x="3" y="5" rx="2" />
+                  <path d="M3 10h18" />
+                </svg>
+              </span>
+              <h3>A clean website</h3>
+              <p>Pages that load fast on phones, look sharp, and make it easy for people to reach you.</p>
+            </article>
+
+            <article class="info-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                  <polyline points="2 17 12 22 22 17" />
+                  <polyline points="2 12 12 17 22 12" />
+                </svg>
+              </span>
+              <h3>A custom web app</h3>
+              <p>Simple tools for sales, bookings, orders, or whatever you’re currently tracking by hand.</p>
+            </article>
+
+            <article class="info-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </span>
+              <h3>Fixes &amp; upgrades</h3>
+              <p>Already have a site that feels slow, outdated, or buggy? I can clean it up properly.</p>
+            </article>
+          </div>
+
+          <div class="center-cta">
+            <a class="btn btn-primary" href="#contact">Talk to me ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="process" aria-labelledby="process-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="kicker">How I work</p>
+              <h2 id="process-heading" class="section-title">
+                Three steps, <span class="muted">kept simple.</span>
+              </h2>
+            </div>
+            <p class="section-note">
+              From your first message to a working site without a bunch of confusing jargon.
+            </p>
+          </div>
+
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num">01</span>
+              <h3>Tell me what you need</h3>
+              <p>Send a short message about the idea or what’s broken. Plain talk is totally fine.</p>
+            </li>
+            <li class="step">
+              <span class="step-num">02</span>
+              <h3>I build it</h3>
+              <p>I design the pages, wire up the backend and database, and test mobile screens as I go.</p>
+            </li>
+            <li class="step">
+              <span class="step-num">03</span>
+              <h3>Check &amp; hand it over</h3>
+              <p>I test everything on phones and laptops, clean up rough edges, and hand over clean code.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-heading">
+        <div class="container faq-grid">
+          <div>
+            <p class="kicker">FAQ</p>
+            <h2 id="faq-heading" class="section-title">
+              Common questions, <span class="muted">short answers.</span>
+            </h2>
+            <p class="faq-lead">Got something else on your mind? Message me and I’ll get back to you.</p>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <h3>
+                <button type="button" class="faq-btn" id="q1" aria-expanded="true" aria-controls="a1">
+                  <span>How much do you charge?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-panel open" id="a1" role="region" aria-labelledby="q1">
+                <div class="faq-inner">
+                  <p>It depends on what you need, so let’s talk first. Tell me about the project and we’ll agree on a fair price together. No fixed packages.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button type="button" class="faq-btn" id="q2" aria-expanded="false" aria-controls="a2">
+                  <span>Will it work properly on phones?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-panel" id="a2" role="region" aria-labelledby="q2">
+                <div class="faq-inner">
+                  <p>Yes. I build for phone screens first, then scale up cleanly for tablets and laptops.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button type="button" class="faq-btn" id="q3" aria-expanded="false" aria-controls="a3">
+                  <span>Can I add more pages or features later?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-panel" id="a3" role="region" aria-labelledby="q3">
+                <div class="faq-inner">
+                  <p>Yes. I keep the code organized so adding new pages, projects, or features later doesn’t mean starting from scratch.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <h3>
+                <button type="button" class="faq-btn" id="q4" aria-expanded="false" aria-controls="a4">
+                  <span>How do I reach you and when do you reply?</span>
+                  <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="faq-panel" id="a4" role="region" aria-labelledby="q4">
+                <div class="faq-inner">
+                  <p>WhatsApp, email, or GitHub, whichever is easier for you. I usually reply within a day.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="about-head">
+            <p class="kicker">About</p>
+            <h2 id="about-heading" class="about-title">
+              So who is
+              <span class="name-box">
+                <span data-name>Yasin</span>
+                <i class="tl" aria-hidden="true"></i>
+                <i class="tr" aria-hidden="true"></i>
+                <i class="bl" aria-hidden="true"></i>
+                <i class="br" aria-hidden="true"></i>
+              </span>?
+            </h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-copy">
+              <p class="about-lead">
+                I’m Yasin, a full-stack web developer who builds practical websites and web apps with the MERN stack.
+              </p>
+              <p>
+                Most of what I make starts with a real problem: keeping track of shop dues by voice, stopping double bookings, or making a site load fast on everyday phones. I handle both the interface people tap on and the API and database running behind it.
+              </p>
+
+              <div class="note-box">
+                <h3>How I use AI</h3>
+                <p>
+                  I don’t rely on AI to think for me. I use it sparingly when it saves time on small tasks or helps double-check a bug, and I read, understand, and test every line that actually ships.
+                </p>
+              </div>
+            </div>
+
+            <div class="skills-box" aria-label="Technical skills">
+              <div>
+                <div class="skill-head">
+                  <h3>Core stack</h3>
+                  <span class="skill-tag">MERN</span>
+                </div>
+                <ul class="pills" data-skills-core></ul>
+              </div>
+
+              <div class="skill-divider">
+                <div class="skill-head">
+                  <h3>Also use when needed</h3>
+                  <span class="skill-sub">Project-based</span>
+                </div>
+                <ul class="pills pills-muted" data-skills-extra></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="center-head">
+            <p class="kicker">Contact</p>
+            <h2 id="contact-heading" class="section-title">
+              Got a project in mind? <span class="muted">Let’s talk.</span>
+            </h2>
+          </div>
+
+          <div class="grid-3">
+            <article class="contact-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z" />
+                </svg>
+              </span>
+              <strong>WhatsApp</strong>
+              <p>Fastest way to start a quick chat about your idea or timeline.</p>
+              <div class="contact-actions">
+                <a class="btn btn-primary" id="wa-link" href="#top">Message on WhatsApp ↗</a>
+              </div>
+            </article>
+
+            <article class="contact-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="16" x="2" y="4" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </span>
+              <strong>Email</strong>
+              <p>Best for sharing details, notes, or links to an existing site.</p>
+              <div class="contact-actions">
+                <a class="btn btn-secondary" id="mail-link" href="#top">Send email ↗</a>
+                <button type="button" class="btn btn-secondary" id="copy-email">Copy email</button>
+              </div>
+            </article>
+
+            <article class="contact-card">
+              <span class="icon-box" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+              </span>
+              <strong>GitHub</strong>
+              <p>Browse code, experiments, and updates as new projects ship.</p>
+              <div class="contact-actions">
+                <a class="btn btn-secondary" id="gh-link" href="#top">View GitHub ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <p class="contact-note" data-response>Replies within 24 hours</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-row">
+        <span>© <span id="year">2026</span> <span data-name>Yasin</span></span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <dialog class="modal" id="project-modal" aria-labelledby="m-title">
+      <div class="modal-body">
+        <div class="modal-top">
+          <div class="modal-meta">
+            <span class="badge" id="m-status"></span>
+            <span class="modal-cat" id="m-cat"></span>
+          </div>
+          <form method="dialog">
+            <button class="modal-close" type="submit" aria-label="Close">✕</button>
+          </form>
+        </div>
+
+        <h2 id="m-title" class="modal-title"></h2>
+        <p id="m-summary" class="modal-summary"></p>
+        <div id="m-media" class="modal-media"></div>
+
+        <div class="modal-details">
+          <div class="detail-box">
+            <h3>The problem</h3>
+            <p id="m-problem"></p>
+          </div>
+          <div class="detail-box">
+            <h3>What I’m building</h3>
+            <p id="m-built"></p>
+          </div>
+          <div class="detail-box detail-full">
+            <h3>What’s still unsolved</h3>
+            <p id="m-unsolved"></p>
+          </div>
+        </div>
+
+        <div id="m-stack" class="pills"></div>
+
+        <div class="modal-footer">
+          <div id="m-actions" class="modal-actions"></div>
+          <p id="m-note" class="modal-note"></p>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
